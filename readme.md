@@ -1,6 +1,6 @@
 ﻿MAIC Supplementary Material and Code
 
-This package contains the code paths used by MAIC in the AAAI 2027 anonymous submission.
+This package contains the code paths used by MAIC in the AAAI 2027 submission.
 
 Directory layout
 
@@ -60,8 +60,4 @@ python src/train_series.py --dataset Twitter-Huangxin --tensorboard-log imgnn-tw
 Configuration
 
 cascade-modeling/src/config.ini points to ../data by default. The expected cascade files are train.data, valid.data, test.data, edges.data, u2idx.data, idx2u.data, and the topic graph file produced by IHDG Construction.
-
-Randomness
-
-The default random seed is 42 for data splitting, teacher training, student distillation, IHDG construction, and cascade-model training. The seed is exposed through --seed, --split-seed, or --random-seed where applicable.
 
